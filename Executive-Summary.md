@@ -8,6 +8,9 @@ We are developing a construction and management simulator themed around a fantas
 ### Favorite Features
 * Users can build, expand and customize their own tavern/guild halls 
 * Users can collect different adventurers and adventuring parties and then send them out on adventures to help accumulate money for your business 
-* Users can customize and upgrade their adventurers so that they can do higher level adventures
+* Users can customize and upgrade their adventurers so that they can send them on higher level adventures
+
 ### Target Audience
-* Age: 15-35
+Our target audience is mainly people who enjoy playing construction and management games as well as having large interest in other High Fantasy properties like Lord of the rings and Dungeons and Dragons.
+
+
