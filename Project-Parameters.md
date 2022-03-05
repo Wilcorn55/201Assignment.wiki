@@ -1,6 +1,6 @@
 # Project Parameters
 ** Constraints ** 
-**Project duration:** March 9th 2022 - April 15th 2022
+**Project duration:** March 9th 2022 - April 15th 2022 <br/>
 **Alpha due:** April 15th 2022
 **Engine:** Unity
 **Target Platforms:** Platform, RAM, CPU, GPU etc.
