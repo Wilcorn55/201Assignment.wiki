@@ -1,13 +1,12 @@
 # Project Parameters  
-** Constraints **  
+**Constraints**  
 **Project duration:** March 9th 2022 - April 15th 2022  
 **Alpha due:** April 15th 2022  
 **Engine:** Unity  
-**Target Platforms:** Platform, RAM, CPU, GPU etc.  
+**Target Platforms:** IOS and Windows, playable on both phones and desktop
 **Primary Programming Language:** C#  
 **Team Size:** #Total, #programmers, #job description etc.  
-**Project Methodology:** Methodology, Framework  
-**Budget:** $#####  
+**Project Methodology:** Unity 
+**Budget:** $0  
 **Software Supported:** IOS and Windows  
-**Target Audience:**  Descriptions of your target audience  
-                      Paragraphic rationale behind your short-list
+**Target Audience:**  Our target audience is mainly between 18 and 35 who are interested in High Fantasy games and Stories(Lord of the Rings, Dungeons and Dragons etc.) 
