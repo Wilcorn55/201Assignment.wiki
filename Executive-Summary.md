@@ -10,4 +10,4 @@ We are developing a construction and management simulator themed around a fantas
 * Users can collect different adventurers and adventuring parties and then send them out on adventures to help accumulate money for your business 
 * Users can customize and upgrade their adventurers so that they can do higher level adventures
 ### Target Audience
-* **** Age: **** 15-35
+* **** Age: 15-35
