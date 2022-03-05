@@ -1,0 +1,6 @@
+# Executive Summary
+## Mission Statement
+A fun and interesting construction and management simulation game themed around a high fantasy world that allows users to customize their own experience.
+
+## High Concept
+We are developing a construction and management simulator themed around a fantasy world the core gameplay will be base around building your own tavern/guild hall and sending different adventurers/ adventuring groups out on different missions to help accumulate your gold and allow you to expand and upgrade your tavern/guild hall and keep users interest and coming back everyday
