@@ -12,7 +12,7 @@ This UI will be used throughout the game whenever the player will be able to pic
 
 
 ## Settings UI  
-This will be our settings menu UI 
+This will be our settings menu UI  
 ![201 Settings UI](https://user-images.githubusercontent.com/84747115/157743478-d325b21b-f8da-45aa-a608-319a5dfc67ea.PNG)  
 
 
