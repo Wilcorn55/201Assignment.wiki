@@ -10,3 +10,7 @@ Players can create an adventures guild and have adventures join and go on advent
 Players can customize the adventurers within their guild and give them different items and upgrades to allow them to complete harder missions and complete easier missions faster.   
 ### Adventures  
 Players can send their adventurers off on adventures that will help earn them gold, items and upgrades the player has to wait a certain amount of real world time for these adventures to complete. The time is based of the skill of the adventures you are sending and the difficulty of the mission.  
+
+
+![Fallout shelter](https://user-images.githubusercontent.com/84747115/157770119-8a756363-b503-4987-a419-32fbec676ee6.jpg)
+
