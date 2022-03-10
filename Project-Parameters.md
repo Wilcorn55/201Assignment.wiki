@@ -5,7 +5,7 @@
 **Engine:** Unity   
 **Target Platforms:** IOS and Windows, playable on both phones and desktop   
 **Primary Programming Language:** C#   
-**Team Size:** #Total, #programmers, #job description etc.   
+**Team Size:** #1, programmers 1   
 **Project Methodology:** Unity   
 **Budget:** $0    
 **Software Supported:** IOS and Windows   
