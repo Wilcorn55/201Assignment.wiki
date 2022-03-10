@@ -20,4 +20,3 @@ This will be our settings menu UI
 This is our UI for our adventure menu where the players can select what adventure they want to send adventurers out on  
 ![Adventure UI](https://user-images.githubusercontent.com/84747115/157765785-9fb6ef69-52e8-4c34-912a-2a060979be11.PNG)
 
-
