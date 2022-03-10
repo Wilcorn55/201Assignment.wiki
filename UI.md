@@ -10,6 +10,6 @@ This is the Main UI for our game it has a simple and minimalist design
 ![201 Menus UI](https://user-images.githubusercontent.com/84747115/157743463-7a118736-f6c8-4667-97bc-a914bef74562.PNG)  
 
 
-##Settings UI  
+## Settings UI  
 ![201 Settings UI](https://user-images.githubusercontent.com/84747115/157743478-d325b21b-f8da-45aa-a608-319a5dfc67ea.PNG)  
 
